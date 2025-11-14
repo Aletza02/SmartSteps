@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartSteps | Walk Smart, Live Healthy</title>
+    <!-- Include Tailwind CSS CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Set global Inter font and a dark base theme */
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #0d1117; /* Dark background */
+            color: #e5e7eb; /* Light text */
+        }
+        /* Custom gradient style for brand highlight (Green to Blue) */
+        .smartsteps-gradient {
+            background: linear-gradient(90deg, #10b981 0%, #3b82f6 100%); 
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: transparent; 
+        }
+        /* Subtle glow animation for the product visualization */
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 10px rgba(59, 130, 246, 0.4), 0 0 20px rgba(16, 185, 129, 0.2); }
+            50% { box-shadow: 0 0 15px rgba(59, 130, 246, 0.7), 0 0 30px rgba(16, 185, 129, 0.4); }
+        }
+        .shoe-animation {
+            animation: pulse-glow 3s infinite alternate;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- 1. HEADER / NAVIGATION -->
+    <header class="bg-gray-900 shadow-xl p-4 sticky top-0 z-10">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <!-- Logo and Title -->
+            <div class="flex items-center space-x-2">
+                <!-- Inline SVG shoe icon with brand gradient -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="url(#gradient-svg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-8 h-8">
+                    <defs>
+                        <linearGradient id="gradient-svg" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M12 17H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h12.5c.6 0 1.2.3 1.6.8l3 4a2 2 0 0 1 0 2.4l-3 4c-.4.5-1 .8-1.6.8H12z"/>
+                    <path d="M10 16v-6" stroke="url(#gradient-svg)"/>
+                    <path d="M7 16v-6" stroke="url(#gradient-svg)"/>
+                </svg>
+                <span class="text-2xl font-extrabold text-white tracking-wider">Smart<span class="smartsteps-gradient">Steps</span></span>
+            </div>
+
+            <!-- Navigation Links -->
+            <nav class="space-x-4">
+                <a href="#inicio" class="text-gray-300 hover:text-white font-medium transition duration-300 hidden sm:inline">Home</a>
+                <a href="#caracteristicas" class="text-gray-300 hover:text-white font-medium transition duration-300 hidden sm:inline">Features</a>
+                <a href="#contacto" class="bg-indigo-600 text-white py-1.5 px-4 rounded-full hover:bg-indigo-700 transition duration-300 shadow-md text-sm font-semibold">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. MAIN SECTION: HERO & PRODUCT -->
+    <main class="max-w-6xl mx-auto p-4 sm:px-6 lg:px-8">
+
+        <!-- HERO SECTION -->
+        <section id="inicio" class="py-16 md:py-24 text-center">
+            <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold mb-4 tracking-tighter">
+                <span class="smartsteps-gradient">Walk Smart</span>, Live Healthy
+            </h1>
+            <p class="text-xl text-gray-400 mb-12 max-w-4xl mx-auto">
+                The smart sneakers that merge <span class="font-semibold text-green-400">real-time health monitoring</span>, <span class="font-semibold text-blue-400">advanced technology</span>, and <span class="font-semibold text-gray-300">eco-sustainable design</span>.
+            </p>
+
+            <!-- Product Image Placeholder -->
+            <div class="relative max-w-lg mx-auto mb-16 p-6 bg-gray-800 rounded-3xl shoe-animation">
+                <!-- Modern Shoe Placeholder -->
+                <img src="https://placehold.co/600x400/0d1117/3b82f6?text=SMARTSTEPS+Exclusive+Design" 
+                     alt="SmartSteps Sneaker Design" 
+                     class="w-full h-auto rounded-xl"
+                     onerror="this.onerror=null; this.src='https://placehold.co/600x400/0d1117/3b82f6?text=SMARTSTEPS+LIMITED+EDITION';"
+                >
+                <div class="absolute bottom-4 right-4 bg-yellow-500 text-gray-900 font-bold px-3 py-1 rounded-full text-sm shadow-xl transform rotate-3">
+                    LIMITED EDITION
+                </div>
+            </div>
+
+            <!-- CTA and Pricing -->
+            <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <a href="#precio" class="bg-green-600 text-white font-bold py-3 px-10 rounded-full shadow-lg hover:bg-green-700 transition duration-300 transform hover:scale-105 w-full sm:w-auto text-lg text-center">
+                    Pre-order Now!
+                </a>
+                <div class="text-2xl font-bold text-gray-200">
+                    $180 USD <span class="text-base font-normal text-gray-500 line-through">(Regular $200)</span>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 3. KEY FEATURES SECTION (3 points) -->
+        <section id="caracteristicas" class="py-16 border-t border-gray-700">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">Technology in Every Step</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <!-- Feature 1: Health and Wellness -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-2xl border-t-4 border-green-500 hover:shadow-green-900/50 transition duration-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-green-400 mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10s-2.1-1.3-3.4-1.3c-1.7 0-3 1-3 3 0 1.4.3 2.6 1.6 3.4L20 19l-4-4"/></svg>
+                    <h3 class="text-2xl font-semibold mb-3 text-white">Integrated Health Monitoring</h3>
+                    <p class="text-gray-400">Built-in sensors track heart rate, step count, and posture control. Receive personalized alerts to maintain your daily balance and well-being.</p>
+                </div>
+
+                <!-- Feature 2: Innovation and Technology -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-2xl border-t-4 border-blue-500 hover:shadow-blue-900/50 transition duration-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-blue-400 mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                    <h3 class="text-2xl font-semibold mb-3 text-white">Solar Charging and GPS</h3>
+                    <p class="text-gray-400">Assisted solar panels extend battery life without reliance on cables. Built-in GPS and Wi-Fi/Bluetooth offer accurate performance analysis.</p>
+                </div>
+
+                <!-- Feature 3: Sustainable Commitment -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-2xl border-t-4 border-yellow-500 hover:shadow-yellow-900/50 transition duration-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-yellow-400 mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 19l-2-2m-2-2l-2-2m0 0l-2-2m0 0l-2-2m0 0l-2-2m0 0l-2-2m0 0l-2-2"/><path d="M12 21.5L4 17.6V6.4L12 2.5L20 6.4V17.6L12 21.5Z"/></svg>
+                    <h3 class="text-2xl font-semibold mb-3 text-white">Eco-Conscious Design</h3>
+                    <p class="text-gray-400">Crafted from recycled and biodegradable materials. Our commitment to sustainability ensures a minimal carbon footprint with every pair.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PARTNERS & APP SECTION -->
+        <section id="colaboradores" class="py-16 border-t border-gray-700">
+            <div class="flex flex-col md:flex-row items-center justify-between space-y-8 md:space-y-0 md:space-x-12 p-8 bg-gray-900 rounded-xl shadow-2xl">
+                <div class="md:w-1/2">
+                    <h3 class="text-3xl font-bold mb-4 text-white">Connect. Control. Improve.</h3>
+                    <p class="text-gray-400 mb-6">
+                        All data from your SmartSteps syncs with our secure mobile application. Detailed analytics, social challenges, and wellness management in the palm of your hand.
+                    </p>
+                    <span class="text-lg font-semibold smartsteps-gradient">#MoveSmarter</span>
+                </div>
+                <div class="md:w-1/2 flex flex-col items-center">
+                    <p class="text-gray-300 mb-3 text-xl font-medium">Supported by:</p>
+                    <div class="flex space-x-8 items-center">
+                        <!-- Placeholder Samsung -->
+                        <span class="text-3xl font-extrabold text-white">SAMSUNG</span>
+                        <!-- Placeholder Adidas (Simulated Tech Partner) -->
+                        <span class="text-3xl font-extrabold text-white/50 italic">adidas</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 5. FOOTER - CONTACT -->
+    <footer id="contacto" class="bg-gray-900 border-t border-indigo-700 text-white mt-16 p-8">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+
+            <!-- Column 1: Mission -->
+            <div>
+                <h4 class="text-xl font-bold mb-4 smartsteps-gradient">Our Mission</h4>
+                <p class="text-sm text-gray-400">
+                    To enhance lives by designing innovative, comfortable, and eco-friendly smart sneakers that blend technology and style effortlessly.
+                </p>
+            </div>
+
+            <!-- Column 2: Contact Info -->
+            <div>
+                <h4 class="text-xl font-bold mb-4 text-white">Contact Us</h4>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li class="flex items-center justify-center md:justify-start">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 mr-2 text-green-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2 2h-3.41c-.44 0-.84-.1-1.2-.24a21.43 21.43 0 0 1-5.69-5.69 21.43 21.43 0 0 1-5.69-5.69c-.14-.36-.24-.76-.24-1.2V4a2 2 0 0 1 2-2h3c.36 0 .69.1 1 .24L12 4.41l.24.59c.14.31.21.65.21 1V9.58a1 1 0 0 1-.36.78l-2.45 2.15c.98 1.83 2.76 3.61 4.59 4.59l2.15-2.45a1 1 0 0 1 .78-.36H18z"/></svg>
+                        +1 (823) 356-4512
+                    </li>
+                    <li class="flex items-center justify-center md:justify-start">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 mr-2 text-blue-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        info@smartsteps.com
+                    </li>
+                    <li class="flex items-center justify-center md:justify-start">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 mr-2 text-yellow-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.51L12 22l-8.59-8.49A5 5 0 0 1 12 4.51a5 5 0 0 1 8.59 9z"/><path d="M12 12L12 12"/></svg>
+                        Mirador Sur, Santo Domingo, Dominican Republic
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Legal/Values -->
+            <div>
+                <h4 class="text-xl font-bold mb-4 text-white">Our Values</h4>
+                <ul class="space-y-2 text-sm text-gray-400 list-disc list-inside">
+                    <li>Continuous Innovation</li>
+                    <li>Sustainability Focus</li>
+                    <li>Health and Wellness</li>
+                    <li>Premium Quality</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="mt-8 pt-4 border-t border-gray-700 text-center">
+            <p class="text-xs text-gray-500">
+                © 2025 SmartSteps. All rights reserved. | Walk Smart, Live Healthy.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
